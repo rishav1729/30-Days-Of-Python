@@ -19,3 +19,10 @@ numpy.ipynb
 .vscode/
 *~
 test.py
+
+# Local environment & personal setup
+.venv/
+venv/
+.pytest_cache/
+*.pyc
+.env
